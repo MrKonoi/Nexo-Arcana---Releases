@@ -5,23 +5,20 @@ Atualização da beta: o jogo avisa sozinho quem já tem a beta anterior.
 ## Arquivos desta release
 - `nexo-arcana-beta-windows.zip` — Windows (extrair e abrir NexoArcana.exe)
 - `nexo-arcana-beta-macos.zip` — macOS universal (Apple Silicon + Intel)
-- `nexo-arcana-beta.apk` — Android 7.0+ (permitir instalação)
+- `nexo-arcana-beta.apk` — Android 7.0+ (permitir instalação; instala por cima)
 
 ## O que tem de novo
-- A caravana chegou: menu na Praça da Lua Crescente, com a rota da jornada (Feira → Estufa → Arquivo → Supremo) e a caravana da Vexa estacionada
-- Cenários pintados por lugar: Feira Arcana, Estufa Alquímica e Arquivo Vivo, cada um com sua luz e materiais
-- Vexa viva na loja: ajeita a cartola ao abrir, confere a promoção com a lupa, moeda girando, bigode falso caindo — e reage quando você compra, vende, roleta ou cura
-- Loja limpa: sem textos explicando regra na tela; a etiqueta amarela é a promoção da visita e o valor de venda aparece na bandeja ao arrastar
-- Batalha limpa: sem placas de nome, fila organizada em bandeja (ordem lida da esquerda pra direita), HP nas barras
-- Menu limpo: Jogar em destaque, Desafio diário e Rank ao lado, resto em Mais opções
-- Rank em tabela com colunas (jogador, até onde chegou, maior golpe, personagens, build, data)
-- Tutorial jogável na primeira vez: uma run guiada e curta mostrando o funcionamento, pulável
-- Salas com mecânica própria telegrafada no scout (cortina, raiz, carimbo e palco mexem com a ordem da fila — reordenar é a resposta)
-- Espelho Escarlate reflete a cada golpe repetido da mesma carta, sem teto
-- Entre bosses: escolha entre +1 slot ou melhorar uma carta
-- Item em promoção em toda loja (uma carta com desconto; roletar encerra a promoção da visita)
-- 4 personagens jogáveis: Violeta é a inicial e libera Kubo, Nyra e Runa por feitos; os demais chegam depois ("em breve"). A dupla inclina as ofertas pras famílias dela, sem fechar nenhuma build
-- Lua crescente dourada redesenhada e luz ambiente mais suave
+- A caravana chegou: menu na Praça, cenários por lugar (Feira → Estufa → Arquivo → Palco do Supremo → Oficina do Tempo no Endless) e a Sala Escarlate como desvio
+- Inimigos são monstros: Mascote-Máscara, Broto Bravo e Ficha Fugitiva; elites Tatu-Cofre, Broto Tóxico e Centopeia de Marcadores; bosses Barraca Viva, Flor-Mãe Alquímica e O Índice, o mago de papéis
+- Boss Supremo em duas fases: O Palco da Lua Crescente e, no Intervalo, a Nebula em fundo cósmico — a regra da fila inverte
+- Espelho Escarlate e Guardião Prismático na Sala Escarlate
+- Vexa atrás do balcão da caravana, de cartola e bigode falso; uma carta em promoção por visita à loja
+- 5 personagens jogáveis: Nyra (Acúmulo) é a inicial; Kubo, Violeta, Runa e Íris liberam por feitos, com animação de desbloqueio ao voltar ao menu. Os demais chegam depois ("em breve")
+- Nova família Elementais (fogo, veneno e gelo, com cartas de trigger), ligada à Violeta alquimista
+- Escolha entre +1 slot ou melhorar uma carta desde o Ato 1 — o slot adiado volta depois, ninguém fica sem os 6 slots
+- Salas com mecânica própria telegrafada (cortina, raiz, carimbo, palco, gravidade): reordenar a fila é a resposta
+- Tutorial jogável na primeira vez, menu limpo, rank em tabela, desafio diário e rank online
+- Endless com vida e contra-ataque escalando cada vez mais rápido
 
 Builds sem assinatura: Windows (SmartScreen) e macOS (Gatekeeper) podem
 pedir confirmação na primeira abertura. Não desative proteções do sistema;

@@ -1,6 +1,6 @@
 # Nexo Arcana Beta 4.1 (beta-4.1)
 
-Atualização da beta: quem já tem a beta-4 recebe o aviso dentro do jogo.
+Atualização da beta 4: baixe por cima da anterior, o progresso é mantido. (O aviso dentro do jogo da beta-4 não reconhece tag com ponto; a partir desta versão reconhece.)
 
 ## Arquivos desta release
 - `nexo-arcana-beta-windows.zip` — Windows (extrair e abrir NexoArcana.exe)
